@@ -1,5 +1,3 @@
-Sending a color
-
 Three commands are sent to the keyboard, after each one, some data is read from the keyboard. Each of these commands seems to be similar to our previous data (RGB - one for each command) AT THE END of all three commands & data reads, two commands are sent that look exactly the same. I suspect these commands “apply” the color (and i think two are sent just to make sure it applied, i don’t think there’s any difference between the two apply commands)
 
 Note: the keyboard is split into different zones, RGB are not always sent in the same order.
